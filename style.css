@@ -1,0 +1,125 @@
+/* Navbar */
+
+.navbar {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #333; /* keep brownish-black */
+
+  padding: 15px 20px;
+
+  color: white;
+
+  border-bottom: 2px solid #999;
+
+}
+
+.logo {
+
+  font-size: 1.5em;
+
+  font-weight: bold;
+
+  font-family: Georgia, serif;
+
+}
+
+/* Hide menu by default on mobile */
+
+.nav-links {
+
+  list-style: none;
+
+  display: none; 
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  background: #333;
+
+  position: absolute;
+
+  top: 60px;
+
+  right: 20px;
+
+  padding: 20px;
+
+  border: 1px solid #999;
+
+}
+
+.nav-links a {
+
+  text-decoration: none;
+
+  color: white;
+
+  font-weight: bold;
+
+  transition: color 0.3s;
+
+}
+
+.nav-links a:hover {
+
+  color: #c0a060; /* gold tone */
+
+}
+
+/* Hamburger icon */
+
+.menu-toggle {
+
+  display: block;
+
+  font-size: 1.8em;
+
+  cursor: pointer;
+
+  color: white;
+
+}
+
+/* Show menu when active */
+
+.nav-links.active {
+
+  display: flex;
+
+}
+
+/* Desktop view - show menu normally */
+
+@media (min-width: 769px) {
+
+  .nav-links {
+
+    display: flex !important;
+
+    flex-direction: row;
+
+    position: static;
+
+    background: none;
+
+    border: none;
+
+    padding: 0;
+
+    gap: 25px;
+
+  }
+
+  .menu-toggle {
+
+    display: none;
+
+  }
+
+}
